@@ -1,0 +1,194 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "hello",
+                "hi",
+                "hey",
+                "hii",
+                "good morning",
+                "good afternoon",
+                "good evening",
+                "hello there",
+                "hi there",
+                "hey there",
+                "how are you",
+                "how are you doing",
+                "what's up",
+                "howdy",
+                "nice to meet you",
+                "greetings",
+                "good day",
+                "is anyone there",
+                "hey chatbot"
+            ],
+            "responses": [
+                "Hello! How can I help you?",
+                "Hi! Nice to meet you.",
+                "Hey there! What would you like to know?"
+            ]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "bye",
+                "goodbye",
+                "see you",
+                "see you later",
+                "exit",
+                "quit",
+                "talk to you later",
+                "i am leaving",
+                "close chat",
+                "that's all"
+            ],
+            "responses": [
+                "Goodbye! Have a nice day.",
+                "See you again!",
+                "Thanks for chatting. Take care!"
+            ]
+        },
+        {
+            "tag": "thanks",
+            "patterns": [
+                "thanks",
+                "thank you",
+                "thank you so much",
+                "thanks a lot",
+                "many thanks",
+                "that helped",
+                "appreciate it",
+                "great thanks",
+                "okay thanks"
+            ],
+            "responses": [
+                "You're welcome!",
+                "Happy to help!",
+                "Anytime! Let me know if you need anything else."
+            ]
+        },
+        {
+            "tag": "artificial_intelligence",
+            "patterns": [
+                "what is ai",
+                "what is artificial intelligence",
+                "define ai",
+                "explain artificial intelligence",
+                "tell me about ai",
+                "meaning of ai",
+                "how does ai work",
+                "why is ai important",
+                "uses of artificial intelligence",
+                "applications of ai",
+                "advantages of ai",
+                "what can ai do",
+                "how is ai used",
+                "explain ai in simple words",
+                "what are intelligent machines",
+                "examples of artificial intelligence",
+                "give me information about ai",
+                "what do you know about ai",
+                "where is ai used",
+                "types of artificial intelligence"
+            ],
+            "responses": [
+                "Artificial Intelligence (AI) is the field of creating computer systems that perform tasks that normally require human intelligence.",
+                "AI enables machines to perform tasks such as understanding language, recognizing images, solving problems and making predictions.",
+                "AI is used in healthcare, education, finance, transport, customer service and robotics."
+            ]
+        },
+        {
+            "tag": "machine_learning",
+            "patterns": [
+                "what is machine learning",
+                "what is ml",
+                "explain machine learning",
+                "define machine learning",
+                "how does machine learning work",
+                "tell me about ml",
+                "types of machine learning",
+                "applications of machine learning",
+                "what is supervised learning",
+                "what is unsupervised learning",
+                "what is reinforcement learning",
+                "difference between ai and ml",
+                "why is machine learning important",
+                "examples of machine learning",
+                "how computers learn from data",
+                "what are ml algorithms",
+                "explain ml in simple words",
+                "machine learning meaning"
+            ],
+            "responses": [
+                "Machine Learning (ML) is a branch of AI that enables computers to learn patterns from data and make predictions.",
+                "In machine learning, an algorithm learns from examples instead of being programmed with every rule.",
+                "Common types of ML include supervised learning, unsupervised learning and reinforcement learning."
+            ]
+        },
+        {
+            "tag": "python",
+            "patterns": [
+                "what is python",
+                "explain python",
+                "what is python programming",
+                "why use python",
+                "features of python",
+                "advantages of python",
+                "what is python used for",
+                "is python easy to learn",
+                "who developed python",
+                "what are python applications",
+                "what is a python interpreter",
+                "why is python popular",
+                "tell me about python",
+                "what can we do with python",
+                "is python a programming language",
+                "python meaning",
+                "uses of python"
+            ],
+            "responses": [
+                "Python is a popular, high-level, general-purpose programming language known for its readable syntax.",
+                "Python is widely used in automation, web development, data science, AI and machine learning.",
+                "Python was created by Guido van Rossum and first released in 1991."
+            ]
+        },
+        {
+            "tag": "customer_support",
+            "patterns": [
+                "i need customer support",
+                "contact customer care",
+                "i have a problem",
+                "i need help with my account",
+                "how can i contact support",
+                "i have a complaint",
+                "talk to customer service",
+                "support team",
+                "can someone help me",
+                "i need assistance",
+                "customer service please",
+                "help me with an issue"
+            ],
+            "responses": [
+                "Our customer support team is here to help. Please describe your issue.",
+                "Please explain your issue so we can assist you.",
+                "I can help guide you. Please share the details of the problem."
+            ]
+        },
+        {
+            "tag": "help",
+            "patterns": [
+                "help",
+                "what can you do",
+                "commands",
+                "show help",
+                "what topics do you know",
+                "what can i ask",
+                "how do i use this chatbot"
+            ],
+            "responses": [
+                "I can answer basic questions about Artificial Intelligence, Machine Learning, Python, and customer support. Try asking: 'What is AI?' or 'What is Python?'"
+            ]
+        }
+    ]
+}
